@@ -6,6 +6,8 @@ EngiMind is a local-first command-line assistant for engineering projects, requi
 
 Open [Releases](https://github.com/elijahizkiel/engimind-releases/releases) and select the executable that matches your operating system and processor. Download SHA256SUMS from the same release. Each build includes the Python runtime. Native engineering applications are installed separately.
 
+Linux users can also [install a package with APT, DNF or Pacman](docs/LINUX.md).
+
 | Platform | File prefix | Verify the downloaded file |
 |---|---|---|
 | Windows | engimind-windows | `Get-FileHash .\engimind-windows-x86_64.exe -Algorithm SHA256` |
@@ -30,3 +32,9 @@ Add the executable directory to your user PATH for access from other folders. Co
 ## Compatibility
 
 The CLI includes project management, SQLite storage, diagnostics and model adapters. Optional engineering workflows require compatible tools. Native CAD publication requires a POSIX environment, FreeCAD workers require a compatible Python 3.12 runtime, and desktop automation is outside the standalone distribution. Review all engineering results before relying on them.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md) explains components, data storage and external services.
+- [Design](docs/DESIGN.md) follows a voltage-divider requirement from approval to verification.
+- [Linux packages](docs/LINUX.md) covers APT, DNF and Pacman installation and removal.
