@@ -1,0 +1,32 @@
+name: Feature request
+description: Describe an engineering workflow you want EngiMind to support.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic examples. Keep secrets, private designs and vulnerabilities out of public issues."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who needs this and what task is difficult?
+      description: Include your current workaround and its limitations.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed behavior
+      description: Describe the expected inputs, outputs and approval steps.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How would you confirm the feature works?
+      description: Include a concrete example with an observable outcome.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Relevant operating system, build or external tools

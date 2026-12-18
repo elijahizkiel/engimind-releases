@@ -1,0 +1,21 @@
+name: Close pull requests in the distribution repository
+on:
+  pull_request_target:
+    types: [opened, reopened]
+permissions:
+  pull-requests: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # Never check out or execute contributor content in this privileged context.
+      - name: Close the request and direct the author to Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh api --method PATCH "repos/$REPO/pulls/$NUMBER" -f state=closed --silent
+          gh api --method POST "repos/$REPO/issues/$NUMBER/comments" --silent \
+            -f body="This repository accepts issues only. Please use https://github.com/$REPO/issues/new/choose for suggestions and ordinary defects. For security concerns, see https://github.com/$REPO/security/policy."

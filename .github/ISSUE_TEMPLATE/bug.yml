@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a reproducible non-security defect.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For security concerns, use the [security policy](https://github.com/elijahizkiel/engimind-releases/security/policy). Do not post secrets or private project files."
+  - type: input
+    id: build
+    attributes:
+      label: Build tag and download filename
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system, CPU, installation method and relevant tool versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps using synthetic data
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, frequency and redacted errors
+    validations:
+      required: true

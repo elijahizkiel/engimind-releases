@@ -38,3 +38,9 @@ The CLI includes project management, SQLite storage, diagnostics and model adapt
 - [Architecture](docs/ARCHITECTURE.md) explains components, data storage and external services.
 - [Design](docs/DESIGN.md) follows a voltage-divider requirement from approval to verification.
 - [Linux packages](docs/LINUX.md) covers APT, DNF and Pacman installation and removal.
+
+## License and feedback
+
+EngiMind is proprietary software by Elias Hizkiel Alota. Personal and internal business use are free. Redistribution and resale are prohibited under the [license](LICENSE).
+
+[Request a feature or report a bug](https://github.com/elijahizkiel/engimind-releases/issues/new/choose) using the [reporting guide](docs/REPORTING.md). This repository accepts issues only. For suspected vulnerabilities, follow the [security policy](SECURITY.md) and keep details private.
